@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Lisata Therapeutics, Inc. (Nasdaq: LSTA) | Investor Relations Concept</title>
+<meta name="description" content="An independent design concept for the Lisata Therapeutics (Nasdaq: LSTA) investor relations page. Not affiliated with Lisata Therapeutics, Inc.; the official IR site is https://ir.lisata.com/.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&amp;family=Figtree:ital,wght@0,400;0,500;0,600;1,400&amp;family=Azeret+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+/* mc:tokens */
+:root{
+  /* palette.mjs --brand "#59cec8,#24444b" --strategy drenched  (drenched)
+     accent   #59cec8 oklch(0.783 0.106 190.6)  Marea aqua (logo favicon, site CSS)
+     deep     #24444b oklch(0.365 0.040 213.4)  Marea deep teal (wordmark)
+     measured: white on --accent-ink 6.84:1, --accent-ink on --paper 6.65:1, --text-mid on --tint 5.66:1 */
+  --H: 190.6; --Hn: 213.4;
+  --accent:        oklch(0.783 0.106 190.6); /* bright: fills only on light stock; text on dark */
+  --accent-lo:     oklch(0.783 0.106 190.6 / 0.14);
+  --accent-lt:     oklch(0.86 0.084 190.6); /* bright accent ON dark surfaces */
+  --accent-ink:    oklch(0.46 0.079 190.6); /* TEXT, links, primary-button background */
+  --accent-ink-d:  oklch(0.40 0.068 190.6); /* hover */
+  --ink:           oklch(0.26 0.015 213.4); /* headings */
+  --deep:          oklch(0.365 0.040 213.4); /* permanently dark band; real wordmark teal */
+  --deep-2:        oklch(0.27 0.034 213.4); /* gravest band / footer / rail */
+  --paper:         oklch(0.99 0.004 213.4);
+  --card:          oklch(0.996 0.003 213.4);
+  --tint:          oklch(0.965 0.020 190.6);
+  --tint-2:        oklch(0.91 0.035 190.6);
+  --text:          oklch(0.31 0.015 213.4);
+  --text-mid:      oklch(0.49 0.015 213.4);
+  --line:          oklch(0.30 0.010 213.4 / 0.13);
+  --line-d:        oklch(0.98 0.020 190.6 / 0.16);
+  --sheet-edge:    oklch(0.40 0.068 190.6 / 0.26);
+  --blind:         oklch(1.00 0.000 0 / 0.5);
+  --blind-k:       oklch(1.00 0.000 0 / 0.85);
+  --sheet-neg:     oklch(0.98 0.020 190.6 / 0.05);
+  --serif:         'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
+  --sans:          'Figtree', system-ui, sans-serif;
+  --mono:          'Azeret Mono', ui-monospace, monospace;
+  --wrap: 1140px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* mc:substrate 9576b9be1505 */
+/* mediaconsole substrate: inlined by scripts/scaffold.mjs, identical on every page. Never edit or retype it;
+   override in page/layer.css or page/surface.css (both load after it). Band: all. Hue-parametric: colours are
+   tokens or oklch(... var(--Hn)). Integrity: opaque nav, content visible without JS, print and forced-colors safe. */
+:where(:root){--wrap:1140px;--ease:cubic-bezier(0.22, 1, 0.36, 1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;scroll-padding-top:88px}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none} img,svg{display:block;max-width:100%} button{font:inherit;cursor:pointer}
+::selection{background:var(--accent-lt);color:var(--deep)}
+:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:2px}
+.sec-dark :focus-visible,.snapshot :focus-visible,footer :focus-visible{outline-color:var(--accent-lt)}
+.wrap{width:min(var(--wrap),100% - 44px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--deep);color:#fff;padding:10px 16px;border-radius:6px;font-size:.85rem;transition:top .2s var(--ease)}
+.skip-link:focus{top:12px}
+.concept-note{background:var(--tint);color:var(--accent-ink-d);font-size:.78rem;text-align:center;padding:8px 16px;position:relative;z-index:101}
+.concept-note a{color:inherit;font-weight:600;text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em;color:var(--ink)}
+h1{font-size:clamp(2.35rem,5.3vw,4rem)} h2{font-size:clamp(1.7rem,3.4vw,2.5rem)} h3{font-size:clamp(1.15rem,2vw,1.4rem)}
+p{max-width:68ch}
+.eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);display:inline-flex;align-items:center;gap:9px;margin-bottom:16px}
+.eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.lead{font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.55;color:var(--text-mid)}
+/* four house buttons: primary + ghost on light stock, primary-light + ghost-light on dark stock.
+   Text on dark uses --accent-lt, never --accent (D16: --accent may be a mid-L real brand colour; it is a fill). */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:11px 22px;border-radius:8px;font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.02em;border:1.5px solid transparent;background:transparent;transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.btn:hover{transform:translateY(-1px)} .btn .arw{font-family:var(--mono);transition:transform .2s var(--ease)} .btn:hover .arw{transform:translateX(3px)}
+.btn-primary{background:var(--accent-ink);color:#fff} .btn-primary:hover{background:var(--accent-ink-d)}
+.btn-ghost{border-color:var(--tint-2);color:var(--accent-ink)} .btn-ghost:hover{background:var(--tint);border-color:var(--accent-ink)}
+.btn-primary-light{background:var(--accent-lt);color:var(--deep)} .btn-primary-light:hover{background:var(--tint)}
+.btn-ghost-light{border-color:oklch(0.98 0.01 var(--Hn)/.4);color:#fff} .btn-ghost-light:hover{background:oklch(0.98 0.01 var(--Hn)/.1)}
+/* nav: opaque by rule (no translucency, no blur); markup is emitted by scaffold.mjs from page.json */
+.site-nav{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);transition:box-shadow .3s var(--ease)}
+.site-nav.scrolled{box-shadow:0 6px 24px oklch(0.3 0.02 var(--Hn)/.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav-brand{display:flex;align-items:center;gap:12px;min-height:44px;min-width:0}
+.nav-logo{display:flex;align-items:center;flex:none}
+.nav-logo img{height:26px;width:auto}
+.nav-name{font-family:var(--serif);font-size:1.2rem;line-height:1.1;color:var(--ink)}
+.nav-tick{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:var(--text-mid);border:1px solid var(--line);border-radius:5px;padding:4px 8px}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a:not(.btn){font-size:.86rem;font-weight:500;color:var(--text-mid);transition:color .2s var(--ease)}
+.nav-links a:not(.btn):hover{color:var(--accent-ink)}
+.nav-links a.active{color:var(--ink);text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+.nav-burger{display:none;flex-direction:column;gap:5px;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:none}
+.nav-burger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* bands: FLAT FILLS, the floor only; page/surface.css must override them (verify FAILs flat pages) */
+main{display:block;overflow-x:clip}   /* a translated reveal or wide motif can never widen the page */
+main>section{padding:clamp(56px,8vw,104px) 0}
+.sec-white{background:var(--paper)} .sec-tint{background:var(--tint)}
+.sec-dark{background:var(--deep);color:oklch(0.9 0.008 var(--Hn))}
+.sec-dark h1,.sec-dark h2,.sec-dark h3{color:#fff} .sec-dark .eyebrow{color:var(--accent-lt)} .sec-dark .eyebrow::before{background:var(--accent)}
+.sec-dark .lead{color:oklch(0.86 0.01 var(--Hn))}
+.sec-head{max-width:660px;margin-bottom:clamp(36px,5vw,56px)} .sec-head p{margin-top:14px}
+/* data sits on its own plate: table.fin cells are transparent, never paint a band behind figures */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table.fin{width:100%;border-collapse:collapse;min-width:540px;font-size:.92rem}
+table.fin caption{text-align:left;font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-mid);padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+table.fin th,table.fin td{text-align:left;padding:14px 20px;border-bottom:1px solid var(--line)}
+table.fin tbody tr:last-child td{border-bottom:none}
+table.fin td.num{font-family:var(--mono);text-align:right;color:var(--ink);font-weight:500}
+table.fin thead th{font-weight:700;color:var(--ink);background:var(--card)}
+footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 28px}
+.fls{padding:32px 0 0;font-size:.78rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn));max-width:98ch} .fls b{color:oklch(0.85 0.01 var(--Hn))}
+.fls a{color:inherit;text-decoration:underline} .fls+.fls{padding-top:14px}
+.market-note{padding-top:18px;margin-top:18px;border-top:1px solid var(--line-d);font-size:.72rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn))}
+/* reveal: hidden only once motion.js has set html.js, so no-JS and JS failure show everything.
+   Direction variants set --reveal-from (components/motion-extra.css); stagger with style="--d:.08s". */
+.reveal{transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal:not(.in){opacity:0;transform:var(--reveal-from,translateY(20px))}
+/* motif pause: motion.js toggles .paused on #hero-motif off-screen, in a hidden tab, or via [data-motif-toggle] */
+.paused,.paused::before,.paused::after,.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+@media (max-width:900px){
+  .nav-burger{display:flex}
+  .nav-links{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:2px;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 22px 20px;opacity:0;transform:translateY(-10px);visibility:hidden;pointer-events:none;transition:opacity .28s var(--ease),transform .28s var(--ease),visibility .28s;box-shadow:0 16px 30px oklch(0.3 0.02 var(--Hn)/.08)}
+  .nav-links.open{opacity:1;transform:none;visibility:visible;pointer-events:auto}
+  .nav-links li{width:100%} .nav-links a:not(.btn){display:block;padding:12px 0} .nav-links .btn{margin-top:10px;display:inline-flex}
+}
+@media (max-width:768px){ .footer-links a,.contact-col a{min-height:44px;display:flex;align-items:center} }   /* 44px tap targets; (0,1,1) so layer.css can restyle */
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{transition:none} .js .reveal:not(.in){opacity:1;transform:none}
+  .btn:hover{transform:none} [class*="motif"]{animation:none!important} [data-motif-toggle]{display:none}
+}
+/* print (D12): decoration off, every reveal shown, dark bands re-inked dark-on-white (backgrounds may not print).
+   A custom dark band must carry .sec-dark so this, its focus ring and its heading colour all apply. */
+@media print{
+  *,*::before,*::after{background-image:none!important;box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
+  .site-nav{position:static} .nav-burger,.skip-link,[data-motif-toggle]{display:none!important}
+  .js .reveal:not(.in){opacity:1!important;transform:none!important}
+  .sec-dark,.sec-dark *,.hero,.hero *,.snapshot,.snapshot *,footer,footer *{background-color:transparent!important;color:#111!important;border-color:#bbb!important}
+  .sec-white,.sec-tint,.sec-dark,footer{background-color:#fff!important;border-top:1px solid #bbb}
+  .btn{background:transparent!important;color:#111!important;border-color:#111!important}
+  .table-scroll{overflow:visible;background:#fff!important}
+  main>section{padding:28px 0}
+}
+/* forced colors: the UA repaints every band to Canvas, so bands get a system seam instead */
+@media (forced-colors:active){
+  .sec-white,.sec-tint,.sec-dark,footer{background-image:none;border-top:1px solid CanvasText}
+  .btn{border-color:ButtonText}
+  .nav-burger span{forced-color-adjust:none;background:CanvasText}
+  .table-scroll{border-color:CanvasText}
+}
+/* mc:nav (computed: the listing chip stops fitting beside logo + burger) */
+@media (max-width:403px){.nav-tick{display:none}}
+/* mc:layer */
+/* Lisata / Marea visible layer: centered-spine, drenched in Marea's deep teal.
+   Bricolage Grotesque display (stand-in for Marea's commercial FT Sterling: a soft-cornered grotesk),
+   Figtree text, Azeret Mono for dates and figures. Aqua #59cec8 is a fill and the tide line only;
+   on light stock all aqua text uses --accent-ink.
+   */
+
+:root{
+    --dose:oklch(0.60 0.105 190.6);   /* aqua darkened for >= 3:1 as a graphic on white */
+  --muted-d:oklch(0.88 0.022 205);  /* body text on the teal bands */
+}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.022em;font-optical-sizing:auto}
+h2{font-size:clamp(1.95rem,3.2vw,2.8rem);line-height:1.08;text-wrap:balance}
+h3{font-size:1.12rem;line-height:1.25;margin:0 0 4px}
+.sec-dark h2{color:#fff}
+p{margin:0 0 16px}
+sup.fn{font-size:.62em;line-height:0;vertical-align:super;margin-left:1px}
+sup.fn a{font-family:var(--mono);font-weight:500;color:var(--accent-ink);padding:0 1px}
+sup.fn a:hover{text-decoration:underline}
+.sec-dark sup.fn a,footer sup.fn a{color:var(--accent-lt)}
+
+/* ---------- the spine: every band opens on a centred head ---------- */
+.spine-head{max-width:1040px;margin:0 auto clamp(28px,3vw,36px);text-align:center}
+.sci,.acro,.team,.tide-band,.investors{padding-top:clamp(52px,5vw,64px);padding-bottom:clamp(56px,5.6vw,76px)}
+.tide-band,.investors{padding-top:clamp(44px,4vw,52px)}
+.spine-head .eyebrow{justify-content:center}
+.spine-head h2{margin:0 auto;font-size:clamp(1.9rem,3.1vw,2.7rem)}
+.spine-lead{margin:14px auto 0;max-width:62ch;color:var(--muted-d)}
+.sec-dark .spine-head .eyebrow{color:var(--accent-lt)}
+
+/* ---------- hero (the drench, centred) ---------- */
+.hero{position:relative;padding:0;overflow:hidden;isolation:isolate}
+.hero-art{position:absolute;inset:0;margin:0;z-index:-1;pointer-events:none}
+.hero-art svg{width:100%;height:100%;display:block}
+.hero-copy{max-width:900px;margin:0 auto;padding:clamp(56px,6.4vw,88px) clamp(20px,4vw,40px) clamp(104px,10vw,132px);text-align:center;display:flex;flex-direction:column;align-items:center}
+.hero-mark{width:78px;height:78px;margin-bottom:26px;overflow:visible}
+.hero .eyebrow{color:var(--accent-lt);justify-content:center}
+.hero h1{color:#fff;font-size:clamp(2.5rem,5vw,4.4rem);line-height:1.0;margin:0 0 22px;max-width:17ch;letter-spacing:-.03em;text-wrap:balance}
+.hero .lead{color:var(--muted-d);font-size:clamp(1.03rem,1.3vw,1.16rem);max-width:58ch;margin:0 0 28px}
+.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:36px}
+.btn-light{background:var(--accent);color:var(--deep-2)} .btn-light:hover{background:var(--accent-lt)}
+.proofs{list-style:none;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 30px;border-top:1px solid var(--line-d);padding-top:22px;margin-bottom:22px;text-align:left}
+.proofs li{display:flex;flex-direction:column;gap:6px}
+.proofs b{font-family:var(--serif);font-weight:600;font-size:1.75rem;line-height:1;color:var(--accent-lt);letter-spacing:-.02em}
+.proofs span{font-size:.86rem;line-height:1.45;color:var(--muted-d)}
+.issuer{font-size:.8rem;line-height:1.55;color:var(--muted-d);margin:0;max-width:66ch}
+.motif-ring{fill:none;stroke:var(--accent);stroke-width:1.4;stroke-opacity:.26}
+.rings circle:nth-child(2){stroke-opacity:.18} .rings circle:nth-child(3){stroke-opacity:.12} .rings circle:nth-child(4){stroke-opacity:.08}
+.m-dot{fill:var(--accent)}
+.m-drop{fill:var(--accent-lt)}
+.motif-tide{fill:none;stroke:var(--accent);stroke-linecap:round}
+.t1{stroke-width:2.4;stroke-opacity:.6} .t2{stroke-width:1.8;stroke-opacity:.36} .t3{stroke-width:1.4;stroke-opacity:.2}
+/* motion: every animated state returns to the drawn base state; no fill modes */
+.motif-ring{animation:motif-ring 7s var(--ease) infinite;animation-delay:calc(var(--r) * .7s)}
+@keyframes motif-ring{50%{stroke-opacity:.04}}
+.motif-drop{transform-box:fill-box;animation:motif-drop 8s ease-in-out infinite}
+.motif-drop.d2{animation-direction:reverse}
+@keyframes motif-drop{50%{transform:translate(1px,1px)}}
+.motif-tide{animation:motif-tide 10s linear infinite}
+.t2{animation-duration:14s} .t3{animation-duration:19s;animation-direction:reverse}
+@keyframes motif-tide{to{transform:translateX(160px)}}
+#hero-motif.paused .motif-ring,#hero-motif.paused .motif-tide,.hero.paused .motif-drop{animation-play-state:paused}
+
+/* ---------- MAR001 (white stock) ---------- */
+.sci-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.sci-copy p{color:var(--text);max-width:60ch}
+.gauge{margin:0;background-color:var(--tint);border-radius:18px;padding:clamp(22px,3vw,34px);box-shadow:inset 0 0 0 1px var(--tint-2)}
+.gauge-h{font:500 .74rem/1.55 var(--mono);color:var(--text-mid);margin-bottom:22px}
+.gauge-plot{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);column-gap:clamp(14px,2vw,26px);border-top:3px solid var(--deep);padding-top:0}
+.g-axis{height:240px;display:flex;flex-direction:column;justify-content:space-between;font:400 .7rem/1 var(--mono);color:var(--text-mid);padding-top:2px}
+.g-axis span:first-child{visibility:hidden}
+.g-col{min-width:0}
+.g-bar{position:relative;height:240px;background:repeating-linear-gradient(to bottom,transparent 0 79px,var(--line) 79px 80px)}
+.g-bar i,.g-bar em{position:absolute;left:14%;right:14%}
+.g-bar i{top:0;height:calc(var(--lo) / 60 * 100%);background-color:var(--deep);background-image:linear-gradient(to bottom,var(--deep),oklch(0.42 0.06 200));border-radius:0 0 4px 4px}
+.g-bar em{top:calc(var(--lo) / 60 * 100%);height:calc((var(--hi) - var(--lo)) / 60 * 100%);background-color:var(--dose);background-image:repeating-linear-gradient(135deg,oklch(1 0 0 / .28) 0 3px,transparent 3px 7px);border-radius:0 0 8px 8px}
+.g-v{margin:14px 0 2px;font-family:var(--serif);font-weight:600;font-size:clamp(1.15rem,1.7vw,1.45rem);line-height:1.1;color:var(--ink);letter-spacing:-.01em}
+.g-l{margin:0;font-size:.86rem;color:var(--text-mid);line-height:1.35}
+.g-l span{font-family:var(--mono);font-size:.72rem;margin-left:4px}
+.gauge-notes{list-style:none;margin-top:8px;padding-top:18px;border-top:1px solid var(--line);display:grid;gap:12px}
+.gauge-notes li{font-size:.88rem;line-height:1.5;color:var(--text);padding-left:20px;position:relative}
+.gauge-notes li::before{content:'';position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--dose)}
+
+/* ---------- the tide chart (signature, deep band) ---------- */
+.tide{margin:0}
+.tide-grid{display:grid;grid-template-columns:minmax(150px,.8fr) repeat(4,minmax(0,1fr));column-gap:clamp(10px,1.4vw,18px)}
+.tg-corner{grid-row:1/3;align-self:start;padding-top:2px!important;padding:0 0 10px;display:grid;gap:8px}
+.tg-corner p{margin:0;display:flex;align-items:center;gap:8px;font:400 .74rem/1.2 var(--mono);color:var(--muted-d)}
+.tg-corner .dot{width:11px;height:11px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--accent)}
+.tg-corner .dot.on{background:var(--accent)}
+.tg-corner .tg-asof{font-size:.68rem;opacity:.85}
+.tg-col{margin:0;display:flex;align-items:center;gap:10px;font:500 .78rem/1.2 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:#fff;padding-bottom:6px}
+.tg-col .dot{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--accent);flex:none}
+.tg-col.done .dot{background:var(--accent)}
+.tg-col.done{color:var(--accent-lt)}
+.tide-line{grid-column:2/-1;width:100%;height:80px;display:block;margin:2px 0 6px}
+.tl-done{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round}
+.tl-next{fill:none;stroke:var(--accent-lt);stroke-width:2.5;stroke-dasharray:2 9;stroke-linecap:round}
+.motif-swell{animation:motif-swell 2.4s linear infinite}
+@keyframes motif-swell{to{stroke-dashoffset:-22}}
+.tg-lane{margin:0;padding:18px 0;border-top:1px solid var(--line-d);display:flex;flex-direction:column;gap:3px}
+.tg-lane b{font-family:var(--serif);font-weight:600;font-size:1.15rem;color:#fff;line-height:1.15}
+.tg-lane span{font-size:.84rem;color:var(--muted-d)}
+.tg-cell{list-style:none;padding:16px 14px;border-top:1px solid var(--line-d);display:grid;align-content:start;gap:12px;background-color:oklch(0.32 0.036 210)}
+.tg-cell.done{background-color:oklch(0.40 0.055 196)}
+.tg-cell li{font-size:.9rem;line-height:1.4;color:oklch(0.95 0.012 200);display:flex;flex-direction:column;gap:3px}
+.tg-cell li b{font:500 .72rem/1.2 var(--mono);color:var(--accent-lt);letter-spacing:.03em}
+.tg-cell + .tg-lane{margin-top:10px}
+.tide figcaption{margin-top:18px;font:400 .76rem/1.6 var(--mono);color:var(--muted-d)}
+
+/* ---------- MAR002 (tint stock) ---------- */
+.acro-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,5vw,68px);align-items:start}
+.cal{margin:0;background-color:var(--card);border:1px solid var(--tint-2);border-radius:18px;padding:clamp(22px,3vw,34px);box-shadow:0 18px 40px oklch(0.3 0.04 213 / .08)}
+.cal-h{font-family:var(--serif);font-weight:600;font-size:1.3rem;color:var(--ink);letter-spacing:-.01em;margin-bottom:18px}
+.cal-k{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:.88rem;color:var(--text)}
+.cal-k + .cal-svg{margin-bottom:12px}
+.kk{width:12px;height:12px;border-radius:50%;flex:none}
+.kk-d{background:oklch(0.49 0.015 213.4 / .55)} .kk-m{background:var(--dose)}
+.cal-svg{width:100%;height:auto;display:block}
+#cal-day circle,.cal-days-1{fill:oklch(0.49 0.015 213.4 / .5)}
+.cal-doses circle{fill:var(--dose)}
+.cal-trough{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--tint-2);font-size:.92rem;line-height:1.55;color:var(--text)}
+.cal-note{margin:6px 0 0;font:400 .74rem/1.55 var(--mono);color:var(--text-mid)}
+.acro-copy p{color:var(--text)}
+.acro-facts{display:grid;gap:0;margin:6px 0 22px;border-top:1px solid var(--line)}
+.acro-facts div{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.acro-facts dt{font-family:var(--serif);font-weight:600;font-size:1.9rem;line-height:1;color:var(--accent-ink);letter-spacing:-.02em}
+.acro-facts dd{margin:0;font-size:.92rem;line-height:1.45;color:var(--text)}
+
+/* ---------- team (white stock) ---------- */
+.team-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(32px,5vw,68px);align-items:start}
+.team-copy p{color:var(--text)}
+.backers-h{font:500 .74rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);margin:26px 0 10px}
+.backers{list-style:none;columns:2;column-gap:28px}
+.backers li{break-inside:avoid;padding:8px 0;border-top:1px solid var(--line);font-family:var(--serif);font-weight:500;font-size:1.02rem;color:var(--ink)}
+.people{display:grid;gap:12px}
+.person{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.person:hover{transform:translateY(-2px);box-shadow:0 14px 30px oklch(0.3 0.04 213 / .1)}
+.person img{grid-row:1/4;width:100%;height:100%;min-height:128px;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.02)}
+.person h3{margin:16px 16px 2px 0}
+.person .role{margin:0 16px 6px 0;font:500 .7rem/1.35 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--accent-ink)}
+.person p:last-child{margin:0 16px 14px 0;font-size:.87rem;line-height:1.45;color:var(--text-mid)}
+.people-src{margin:2px 0 0;font:400 .72rem/1.5 var(--mono);color:var(--text-mid)}
+
+/* ---------- investors (gravest teal) ---------- */
+.investors{padding-block:clamp(56px,5vw,72px)}
+.investors .eyebrow{color:var(--accent-lt)}
+.snap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:20px 0 26px;border-block:1px solid var(--line-d);margin-bottom:clamp(30px,4vw,46px)}
+.snap>div{text-align:center}
+.snap dt{font:500 .7rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-lt)}
+.snap dd{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,3vw,2.6rem);color:#fff;margin:8px 0 4px;line-height:1.02;letter-spacing:-.02em}
+.snap span{font-size:.84rem;color:var(--muted-d)}
+.inv-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.investors h3{color:#fff;font-size:1.08rem;margin:0 0 14px}
+.tl{list-style:none}
+.tl li{display:grid;grid-template-columns:7.4rem minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid var(--line-d)}
+.tl time{font:500 .76rem/1.6 var(--mono);color:var(--accent-lt)}
+.tl a{color:oklch(0.95 0.01 200);line-height:1.45;transition:color .2s var(--ease)}
+.tl a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--accent)}
+.inv-cta{display:flex;flex-direction:column;align-items:stretch;gap:12px;margin:0 0 28px}
+.inv-cta .btn{justify-content:center}
+.contact p{color:var(--muted-d);font-size:.92rem;line-height:1.6}
+.contact a:not(.btn){color:#fff;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px;overflow-wrap:anywhere}
+.contact h3:not(:first-child){margin-top:22px}
+
+/* ---------- footer ---------- */
+footer{background:var(--deep-2)}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px;padding-bottom:28px;border-bottom:1px solid var(--line-d)}
+.foot-logo{width:160px;height:auto}
+.footer-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0}
+.footer-links a{color:oklch(0.9 0.015 200);font-size:.86rem;text-decoration:underline;text-decoration-color:oklch(0.86 0.084 190.6 / .5);text-underline-offset:4px}
+.sources-wrap{padding-top:26px}
+.sources-h{font:500 .72rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-lt);margin:0 0 10px}
+.sources{padding-left:22px;font-size:.78rem;line-height:1.6;color:oklch(0.78 0.02 205);display:grid;gap:4px;max-width:112ch}
+.sources a{color:oklch(0.92 0.015 200);text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .tide-grid{grid-template-columns:minmax(120px,.7fr) repeat(4,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .hero-copy{padding-top:44px}
+  .hero-mark{width:60px;height:60px}
+  .sci-grid,.acro-grid,.team-grid,.inv-grid{grid-template-columns:minmax(0,1fr)}
+  .tide-grid{display:block}
+  .tg-corner,.tg-col,.tide-line{display:none!important}
+  .tg-lane{padding:20px 0 10px}
+  .tg-cell{margin-bottom:8px;border-radius:10px;border-top:0}
+  .tg-cell::before{content:attr(data-when);font:500 .7rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.9}
+  .snap{grid-template-columns:minmax(0,1fr)}
+  .people{order:2}
+  .acro-copy{order:-1}
+}
+@media (max-width:640px){
+  .hero .eyebrow::before,.spine-head .eyebrow::before{display:none}
+  .proofs{grid-template-columns:minmax(0,1fr);gap:14px}
+  .proofs li{flex-direction:row;align-items:baseline;gap:12px}
+  .proofs b{min-width:5.2rem;font-size:1.45rem}
+  .gauge-plot{column-gap:12px}
+  .g-bar,.g-axis{height:200px}
+  .g-bar{background:repeating-linear-gradient(to bottom,transparent 0 66px,var(--line) 66px 67px)}
+  .acro-facts div{grid-template-columns:6.8rem minmax(0,1fr);gap:12px}
+  .acro-facts dt{font-size:1.55rem}
+  .backers{column-gap:16px}
+  .backers li{font-size:.9rem}
+  .tl li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .person{grid-template-columns:96px minmax(0,1fr);column-gap:14px}
+  .person h3{font-size:1.02rem;margin:14px 12px 2px 0}
+  .person .role{margin:0 12px 6px 0}
+  .person p:last-child{margin:0 12px 14px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  .motif-ring,.motif-drop,.motif-tide,.motif-swell{animation:none}
+}
+@media print{
+  .hero,.tide-band,.investors{background:#fff!important;color:#000!important}
+  .hero *,.tide-band *,.investors *{color:#000!important}
+}
+/* mc:surface */
+/* Surface system, derived from the signature: the tide. Every band carries a ruling of shallow
+   scallops (a 44 x 22 swell module, the tide chart's line repeated), in the polarity its stock needs:
+   white stock  - aqua-ink trim hairlines 11px inside each edge (ink, under), head wash LAST so it sits beneath the trims.
+   tint stock   - BLIND WHITE scallops (white raises contrast on a tint), a white sheen at the head.
+   deep stocks  - hero, tide band, investors: NEGATIVE scallops plus one aqua bloom each.
+   No pattern sits behind a table or a chart: the gauge and the calendar have their own solid panels. */
+
+:root{
+  --sheet-edge:oklch(0.46 0.079 190.6 / 0.28);
+  --blind:oklch(1 0 0 / 0.6);
+  --sheet-neg:oklch(0.98 0.02 190.6 / 0.06);
+}
+
+/* --- white stock: trims first (top layers are thin lines), wash last --- */
+.sec-white{
+  background-color:var(--paper);
+  background-image:
+    linear-gradient(var(--sheet-edge),var(--sheet-edge)),
+    linear-gradient(var(--sheet-edge),var(--sheet-edge)),
+    linear-gradient(to bottom,var(--tint) 0,oklch(0.99 0.004 213.4 / 0) 260px);
+  background-size:1px 100%,1px 100%,100% 100%;
+  background-position:11px 0,calc(100% - 11px) 0,0 0;
+  background-repeat:no-repeat}
+
+/* --- tint stock (MAR002): blind white scallops on the 44 x 22 swell module --- */
+.sec-tint{
+  background-color:var(--tint);
+  background-image:
+    linear-gradient(to bottom,oklch(1 0 0 / .55) 0,oklch(1 0 0 / 0) 220px),
+    radial-gradient(circle at 50% 100%,transparent 0 20px,var(--blind) 20px 21.4px,transparent 22px);
+  background-size:100% 100%,44px 22px;
+  background-position:0 0,calc(50% + 22px) 0}
+
+/* --- hero: the drench; an aqua bloom behind the mark, negative scallops --- */
+.hero.sec-dark{
+  background-color:var(--deep);
+  background-image:
+    radial-gradient(42% 58% at 78% 46%,oklch(0.44 0.065 197 / .5),transparent 72%),
+    radial-gradient(60% 50% at 0 100%,oklch(0.24 0.03 213.4 / .7),transparent 70%),
+    radial-gradient(circle at 50% 100%,transparent 0 20px,var(--sheet-neg) 20px 21.4px,transparent 22px);
+  background-size:100% 100%,100% 100%,44px 22px}
+
+/* --- tide band: deep teal, the tide rising from the bottom edge --- */
+.tide-band.sec-dark{
+  background-color:var(--deep);
+  background-image:
+    linear-gradient(to top,oklch(0.42 0.06 196 / .5),transparent 46%),
+    radial-gradient(50% 40% at 100% 0,oklch(0.30 0.035 213.4 / .8),transparent 70%),
+    radial-gradient(circle at 50% 100%,transparent 0 20px,var(--sheet-neg) 20px 21.4px,transparent 22px);
+  background-size:100% 100%,100% 100%,44px 22px}
+
+/* --- investors: gravest teal, a bloom behind the snapshot --- */
+.investors.sec-dark{
+  background-color:var(--deep-2);
+  background-image:
+    radial-gradient(55% 40% at 18% 0,oklch(0.40 0.06 196 / .55),transparent 70%),
+    radial-gradient(circle at 50% 100%,transparent 0 20px,var(--sheet-neg) 20px 21.4px,transparent 22px);
+  background-size:100% 100%,44px 22px}
+
+.table-scroll{background:var(--card)}
+@media print{ .sec-white,.sec-tint,.sec-dark{background-image:none} }
+@media (forced-colors:active){ /* background-image is dropped; flat background-color fills carry each band */ }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept-note">Independent design concept. Not affiliated with Lisata Therapeutics, Inc. Official investor relations: <a href="https://ir.lisata.com/" target="_blank" rel="noopener">ir.lisata.com</a></div>
+
+<header class="site-nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="#hero"><span class="nav-logo"><img src="img/logo.svg" alt="Marea Therapeutics, a Lisata Therapeutics company" width="136" height="22"></span><span class="nav-tick">Nasdaq: LSTA</span></a>
+    <nav aria-label="Primary">
+      <button class="nav-burger" id="nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#mar001">MAR001/5</a></li>
+        <li><a href="#catalysts">Catalysts</a></li>
+        <li><a href="#mar002">MAR002</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#investors">Investors</a></li>
+        <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000320017&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings</a></li>
+        <li><a class="btn btn-primary" href="https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm" target="_blank" rel="noopener">Presentation <span class="arw" aria-hidden="true">-&gt;</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section id="hero" class="hero sec-dark">
+  <figure class="hero-art" id="hero-motif" aria-hidden="true">
+    <svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMax slice" focusable="false">
+      <g class="rings">
+        <circle class="motif-ring" style="--r:0" cx="600" cy="330" r="250"/>
+        <circle class="motif-ring" style="--r:1" cx="600" cy="330" r="330"/>
+        <circle class="motif-ring" style="--r:2" cx="600" cy="330" r="415"/>
+        <circle class="motif-ring" style="--r:3" cx="600" cy="330" r="505"/>
+      </g>
+      <g class="tides">
+        <path class="motif-tide t1" d="M-160 672 q40 -16 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0"/>
+        <path class="motif-tide t2" d="M-160 694 q40 -12 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0"/>
+        <path class="motif-tide t3" d="M-160 712 q40 -9 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0"/>
+      </g>
+    </svg>
+  </figure>
+  <div class="hero-copy">
+    <svg class="hero-mark" viewBox="0 0 41 41" role="img" aria-label="Marea logomark">
+          <path class="m-dot" d="M30.9998 0.273251C25.7384 0.357345 21.8135 4.56208 21.6862 9.41854C21.5589 14.9478 26.1415 19.0894 31.0847 19.0474C36.3462 19.1104 40.6953 14.8637 40.6529 9.60776C40.6529 4.39389 36.3249 0.189156 30.9998 0.273251Z"/>
+          <path class="m-dot" d="M18.928 30.8417C18.9704 25.6699 14.5364 21.2128 8.97788 21.5072C3.86493 21.7805 -0.0599539 25.9852 0.00369285 30.9888C0.0673396 36.3499 4.52261 40.4495 9.80529 40.3023C14.9182 40.1552 19.0765 35.8243 18.9492 30.8627"/>
+          <path class="m-drop motif-drop" d="M30.6812 21.4862C25.6743 21.7385 21.8343 25.775 21.707 30.6315V30.6735C21.4949 36.0976 18.2277 38.7676 16.5729 39.7767C16.3395 39.9239 16.4456 40.2813 16.7001 40.2813H31.6359C36.664 40.0501 40.7798 35.7612 40.6525 30.8417C40.695 25.6699 36.2609 21.2129 30.7024 21.5072H30.6812V21.4862Z"/>
+          <path class="m-drop motif-drop d2" d="M9.97522 19.0476C14.9821 18.7953 18.8221 14.7588 18.9494 9.9023V9.86026C19.1616 4.43615 22.4288 1.76615 24.0836 0.757012C24.3382 0.63087 24.2321 0.273468 23.9563 0.273468H9.02052C3.97121 0.504728 -0.144612 4.79355 0.00389674 9.71309C-0.0385344 14.8849 4.39552 19.3419 9.95401 19.0476H9.97522Z"/>
+        </svg>
+      <p class="eyebrow reveal">Nasdaq: LSTA &middot; Cardioendocrine medicines</p>
+      <h1 class="reveal" style="--d:.06s">The next frontier of medicines for cardioendocrine diseases</h1>
+      <p class="lead reveal" style="--d:.12s">Marea Therapeutics harnesses the latest advances in human genetics to develop first-in-class, next-generation medicines. Its two clinical-stage antibody programs target severe hypertriglyceridemia and acromegaly.<sup class="fn"><a href="#fn-1" id="fr-1">1</a></sup></p>
+      <div class="hero-cta reveal" style="--d:.18s">
+        <a class="btn btn-light" href="https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost-light" href="https://ir.lisata.com/financials-filings/quarterly-results?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=lisata-ir-2026-12&amp;utm_content=hero" target="_blank" rel="noopener">Explore Quarterly Results</a>
+      </div>
+      <ul class="proofs reveal" style="--d:.24s">
+        <li><b>NEJM</b><span>Phase 2b TYDAL-TIMI 78 data for MAR001, presented at AHA and published in November 2026<sup class="fn"><a href="#fn-2" id="fr-2">2</a></sup></span></li>
+        <li><b>$225M</b><span>oversubscribed private placement from life sciences investors, closed Sep 18, 2026<sup class="fn"><a href="#fn-1">1</a></sup><sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+        <li><b>Q4 2027</b><span>expected topline data from both Phase 2 programs<sup class="fn"><a href="#fn-3" id="fr-3">3</a></sup></span></li>
+      </ul>
+      <p class="issuer reveal" style="--d:.3s">Lisata Therapeutics, Inc. acquired Marea on Sep 17, 2026. If stockholders and Nasdaq approve, the company expects to become Marea Therapeutics, Inc., trading as MREA.<sup class="fn"><a href="#fn-4" id="fr-4">4</a></sup></p>
+  </div>
+</section>
+
+<section id="mar001" class="sec-white sci">
+  <div class="wrap spine-head">
+    <p class="eyebrow reveal">MAR001 / MAR005 &middot; severe hypertriglyceridemia</p>
+    <h2 class="reveal" style="--d:.05s">Triglycerides sent into fat, not the liver</h2>
+  </div>
+  <div class="wrap sci-grid">
+    <div class="sci-copy">
+      <p class="reveal" style="--d:.1s">MAR001 is an antibody against ANGPTL4. People born with loss-of-function variants of ANGPTL4 have lower triglycerides, better insulin sensitivity and protection from cardiovascular disease and type 2 diabetes: the human-genetics case for the target. MAR005, a half-life-extended version with an improved pharmacokinetic profile, is the planned Phase 3 candidate, and the FDA has agreed to pharmacokinetic bridging from MAR001.<sup class="fn"><a href="#fn-2">2</a></sup><sup class="fn"><a href="#fn-3">3</a></sup></p>
+      <p class="reveal" style="--d:.15s">More than 3 million US adults have severe hypertriglyceridemia. About 1.8 million of them also have type 2 diabetes, the patients MAR005 is designed for and the core of a projected US market above $10 billion.<sup class="fn"><a href="#fn-3">3</a></sup></p>
+            <ul class="gauge-notes reveal" style="--d:.2s">
+        <li>Primary endpoint met at every dose (p&lt;0.001); published in the <i>New England Journal of Medicine</i><sup class="fn"><a href="#fn-2">2</a></sup></li>
+        <li>No HbA1c rise and no liver-enzyme signal; serious adverse events 2.8% on MAR001 versus 6.9% on placebo through week 24<sup class="fn"><a href="#fn-3">3</a></sup></li>
+      </ul>
+    </div>
+    <figure class="gauge reveal" style="--d:.1s">
+      <figcaption class="gauge-h">Placebo-adjusted fall in triglycerides at week 12 &middot; TYDAL-TIMI 78 Part A, range across the 300, 450 and 900 mg doses</figcaption>
+      <div class="gauge-plot" data-viz role="img" aria-label="All patients, n=235: triglycerides fell 39.1% to 45.5% versus placebo. Patients with baseline triglycerides of 300 mg/dL or more, n=73: 53% to 57% versus placebo. Primary endpoint met at every dose, p<0.001.">
+        <div class="g-axis" aria-hidden="true"><span>0%</span><span>&minus;20%</span><span>&minus;40%</span><span>&minus;60%</span></div>
+        <div class="g-col" style="--lo:39.1;--hi:45.5">
+          <div class="g-bar"><i></i><em></em></div>
+          <p class="g-v">&minus;39.1 to &minus;45.5%</p>
+          <p class="g-l">All patients <span>n=235</span></p>
+        </div>
+        <div class="g-col" style="--lo:53;--hi:57">
+          <div class="g-bar"><i></i><em></em></div>
+          <p class="g-v">&minus;53 to &minus;57%</p>
+          <p class="g-l">Baseline TG &ge;300 mg/dL <span>n=73</span></p>
+        </div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section id="catalysts" class="sec-dark tide-band">
+  <div class="wrap">
+    <div class="spine-head">
+      <p class="eyebrow reveal">Catalysts &middot; the tide chart</p>
+      <h2 class="reveal" style="--d:.05s">Two Phase 3 starts planned for 2028</h2>
+      <p class="spine-lead reveal" style="--d:.1s">Key data from both programs expected in 2027; Phase 3-ready by early 2028.<sup class="fn"><a href="#fn-3">3</a></sup></p>
+    </div>
+    <figure class="tide reveal" style="--d:.12s" data-viz>
+      <div class="tide-grid">
+        <div class="tg-corner" aria-hidden="true"><p><span class="dot on"></span>Delivered</p><p><span class="dot"></span>Expected</p><p class="tg-asof">Company timing, Dec 2026</p></div>
+        <p class="tg-col done"><span class="dot"></span>Delivered in 2026</p>
+        <p class="tg-col"><span class="dot"></span>Mid-2027</p>
+        <p class="tg-col"><span class="dot"></span>H2 2027</p>
+        <p class="tg-col"><span class="dot"></span>H1 2028</p>
+        <svg class="tide-line" viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path class="tl-done" d="M0 66 C 60 66, 90 52, 125 52 S 200 60, 250 50" vector-effect="non-scaling-stroke"/>
+          <path class="tl-next motif-swell" d="M250 50 C 300 40, 340 46, 375 40 S 470 22, 520 28 S 590 26, 625 20 S 760 8, 820 14 S 900 10, 1000 6" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <p class="tg-lane"><b>MAR001 / MAR005</b><span>severe hypertriglyceridemia</span></p>
+        <ul class="tg-cell done" data-when="Delivered in 2026">
+          <li><b>Q2 2026</b>TYDAL Part A 12-week data</li>
+          <li><b>Nov 2026</b>24-week data at AHA, published in NEJM</li>
+        </ul>
+        <ul class="tg-cell" data-when="Mid-2027">
+          <li><b>H1 2027</b>MAR001 Phase 2 mechanistic study topline</li>
+          <li><b>Mid-2027</b>MAR005 Phase 3 dose selection</li>
+        </ul>
+        <ul class="tg-cell" data-when="H2 2027">
+          <li><b>Q4 2027</b>TYDAL Part B topline in severe disease</li>
+        </ul>
+        <ul class="tg-cell" data-when="H1 2028">
+          <li><b>H1 2028</b>MAR005 Phase 3 first patient in</li>
+        </ul>
+        <p class="tg-lane"><b>MAR002</b><span>acromegaly</span></p>
+        <ul class="tg-cell done" data-when="Delivered in 2026">
+          <li><b>Q1 2026</b>Phase 1 topline data</li>
+          <li><b>Sep 30, 2026</b>TROUGH-2 Phase 2 first patient dosed</li>
+        </ul>
+        <ul class="tg-cell" data-when="Mid-2027">
+          <li><b>Mid-2027</b>TROUGH-2 interim data</li>
+        </ul>
+        <ul class="tg-cell" data-when="H2 2027">
+          <li><b>Q4 2027</b>TROUGH-2 topline data</li>
+        </ul>
+        <ul class="tg-cell" data-when="H1 2028">
+          <li><b>H1 2028</b>Phase 3 first patient in</li>
+        </ul>
+      </div>
+      <figcaption>Delivered milestones as reported; future timing reflects the company's expectations in its December 2026 presentation and may change.<sup class="fn"><a href="#fn-3">3</a></sup><sup class="fn"><a href="#fn-2">2</a></sup></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="mar002" class="sec-tint acro">
+  <div class="wrap spine-head">
+    <p class="eyebrow reveal">MAR002 &middot; acromegaly</p>
+    <h2 class="reveal" style="--d:.05s">Built for dosing every two weeks</h2>
+  </div>
+  <div class="wrap acro-grid">
+    <figure class="cal reveal" data-viz>
+      <figcaption class="cal-h">One year of treatment, one dot per injection</figcaption>
+      <p class="cal-k"><span class="kk kk-d"></span>Pegvisomant today: daily injections, 365 a year</p>
+      <svg class="cal-svg" viewBox="0 0 848 160" role="img" aria-labelledby="cal-t">
+        <title id="cal-t">365 daily injections drawn as a 52-week calendar grid, above 26 doses spaced two weeks apart, the MAR002 target profile</title>
+        <defs><pattern id="cal-day" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="4.6"/></pattern></defs>
+        <rect class="cal-days" x="0" y="0" width="832" height="112" fill="url(#cal-day)"/>
+        <circle class="cal-days-1" cx="840" cy="8" r="4.6"/>
+        <g class="cal-doses">
+          <circle cx="8" cy="144" r="7.5"/><circle cx="40" cy="144" r="7.5"/><circle cx="72" cy="144" r="7.5"/><circle cx="104" cy="144" r="7.5"/><circle cx="136" cy="144" r="7.5"/><circle cx="168" cy="144" r="7.5"/><circle cx="200" cy="144" r="7.5"/><circle cx="232" cy="144" r="7.5"/><circle cx="264" cy="144" r="7.5"/><circle cx="296" cy="144" r="7.5"/><circle cx="328" cy="144" r="7.5"/><circle cx="360" cy="144" r="7.5"/><circle cx="392" cy="144" r="7.5"/><circle cx="424" cy="144" r="7.5"/><circle cx="456" cy="144" r="7.5"/><circle cx="488" cy="144" r="7.5"/><circle cx="520" cy="144" r="7.5"/><circle cx="552" cy="144" r="7.5"/><circle cx="584" cy="144" r="7.5"/><circle cx="616" cy="144" r="7.5"/><circle cx="648" cy="144" r="7.5"/><circle cx="680" cy="144" r="7.5"/><circle cx="712" cy="144" r="7.5"/><circle cx="744" cy="144" r="7.5"/><circle cx="776" cy="144" r="7.5"/><circle cx="808" cy="144" r="7.5"/>
+        </g>
+      </svg>
+      <p class="cal-k"><span class="kk kk-m"></span>MAR002 target profile: every two weeks, 26 a year, by auto-injector</p>
+      <p class="cal-note">The MAR002 profile is a company target; TROUGH-2 is testing it in patients.<sup class="fn"><a href="#fn-3">3</a></sup></p>
+      <p class="cal-trough">The randomized TROUGH-2 Phase 2 trial dosed its first patient on Sep 30, 2026 and plans to enroll about 72 people with acromegaly; its primary endpoint is IGF-1 reduction after 10 weeks.<sup class="fn"><a href="#fn-3">3</a></sup><sup class="fn"><a href="#fn-2">2</a></sup></p>
+    </figure>
+    <div class="acro-copy">
+      <p class="reveal" style="--d:.1s">Acromegaly is caused by excess growth hormone, usually from a benign pituitary tumor, and affects about 30,000 people in the US. More than 70% do not respond to first-line somatostatin receptor ligands. MAR002 is a half-life-extended, allosteric human antibody that blocks the growth hormone receptor, the approach of daily pegvisomant.<sup class="fn"><a href="#fn-2">2</a></sup><sup class="fn"><a href="#fn-3">3</a></sup></p>
+      <dl class="acro-facts reveal" style="--d:.15s">
+        <div><dt>65%</dt><dd>peak IGF-1 suppression in healthy volunteers (900 mg, three doses)</dd></div>
+        <div><dt>6 weeks</dt><dd>after one 900 mg dose, IGF-1 was still 43% below baseline</dd></div>
+        <div><dt>0</dt><dd>serious adverse events among 33 dosed participants; no injection-site or liver-test signals</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="sec-white team">
+  <div class="wrap spine-head">
+    <p class="eyebrow reveal">Leadership and backers</p>
+    <h2 class="reveal" style="--d:.05s">A team that has taken medicines to launch</h2>
+  </div>
+  <div class="wrap team-grid">
+    <div class="team-copy">
+      <p class="reveal" style="--d:.1s">Josh Lehrer is President and Chief Operating Officer of Lisata and Chief Executive Officer of Marea; David J. Mazzo is Chief Executive Officer of Lisata. Ted W. Love, M.D., Marea's chairman since 2023 and former President and CEO of Global Blood Therapeutics, joined the board at the acquisition, and Jeffrey Farrow, CFO and Chief Strategy Officer of Tarsus Pharmaceuticals, joined in October 2026.<sup class="fn"><a href="#fn-1">1</a></sup><sup class="fn"><a href="#fn-6" id="fr-6">6</a></sup></p>
+      <p class="backers-h reveal" style="--d:.12s">Investors in the $225 million private placement included<sup class="fn"><a href="#fn-1">1</a></sup></p>
+      <ul class="backers reveal" style="--d:.15s">
+        <li>RA Capital Management</li><li>Forbion</li><li>Third Rock Ventures</li><li>Alpha Wave</li><li>Perceptive Advisors</li><li>Sofinnova Investments</li><li>Omega Funds</li><li>Surveyor Capital</li><li>Columbia Threadneedle</li><li>Nantahala Capital</li><li>Affinity Asset Advisors</li><li>venBio</li><li>Rock Springs Capital</li>
+      </ul>
+    </div>
+    <div class="people reveal" style="--d:.08s">
+      <article class="person"><img src="img/josh-lehrer.jpg" width="250" height="250" loading="lazy" alt="Josh Lehrer, M.D."><h3>Josh Lehrer, M.D.</h3><p class="role">CEO, Marea &middot; President &amp; COO, Lisata</p><p>As CMO of Global Blood Therapeutics, led Oxbryta from pre-IND through commercial launch; later CEO of Graphite Bio.</p></article>
+      <article class="person"><img src="img/rebecca-juliano.jpg" width="400" height="400" loading="lazy" alt="Rebecca Juliano, Ph.D."><h3>Rebecca Juliano, Ph.D.</h3><p class="role">Chief Development Officer</p><p>25+ years in lipid research; led the clinical teams at Amarin behind the REDUCE-IT outcomes trial.</p></article>
+      <article class="person"><img src="img/ethan-weiss.jpg" width="392" height="492" loading="lazy" alt="Ethan Weiss, M.D."><h3>Ethan Weiss, M.D.</h3><p class="role">Chief Scientific Officer</p><p>Cardiologist and former UCSF investigator in metabolism; helped develop the concept for Marea at Third Rock.</p></article>
+      <article class="person"><img src="img/ian-clements.jpg" width="250" height="250" loading="lazy" alt="Ian Clements, Ph.D."><h3>Ian Clements, Ph.D.</h3><p class="role">Chief Financial Officer</p><p>CFO of Mirum Pharmaceuticals from its founding through its growth into a public commercial-stage company.</p></article>
+      <p class="people-src">Roles and photographs from the Marea website.<sup class="fn"><a href="#fn-7" id="fr-7">7</a></sup></p>
+    </div>
+  </div>
+</section>
+
+<section id="investors" class="sec-dark investors">
+  <div class="wrap">
+    <div class="spine-head">
+      <p class="eyebrow reveal">Investor information</p>
+      <h2 class="reveal" style="--d:.05s">Go deeper with the company's materials</h2>
+    </div>
+    <dl class="snap reveal">
+      <div><dt>Cash and cash equivalents</dt><dd>$282.7M</dd><span>Sep 30, 2026<sup class="fn"><a href="#fn-2">2</a></sup></span></div>
+      <div><dt>Private placement</dt><dd>$225M</dd><span>gross proceeds, closed Sep 18, 2026<sup class="fn"><a href="#fn-2">2</a></sup></span></div>
+      <div><dt>Phase 2 toplines</dt><dd>2 in 2027</dd><span>TYDAL Part B and TROUGH-2, both expected Q4 2027<sup class="fn"><a href="#fn-3">3</a></sup></span></div>
+    </dl>
+    <div class="inv-grid">
+      <div class="news reveal">
+        <h3>Recent news and filings</h3>
+        <ol class="tl">
+          <li><time datetime="2026-12-07">Dec 7, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm" target="_blank" rel="noopener">Marea Therapeutics corporate presentation, December 2026</a></li>
+          <li><time datetime="2026-11-13">Nov 13, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/320017/000032001726000044/0000320017-26-000044-index.htm" target="_blank" rel="noopener">Quarterly report on Form 10-Q for the quarter ended Sep 30, 2026</a></li>
+          <li><time datetime="2026-10-14">Oct 14, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/320017/000114036126039602/ef20083796_ex99-1.htm" target="_blank" rel="noopener">Lisata Therapeutics appoints Jeff Farrow to Board of Directors</a></li>
+          <li><time datetime="2026-09-17">Sep 17, 2026</time><a href="https://ir.lisata.com/news-releases/news-release-details/lisata-therapeutics-announces-acquisition-marea-therapeutics-and?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=lisata-ir-2026-12&amp;utm_content=news" target="_blank" rel="noopener">Lisata Therapeutics announces acquisition of Marea Therapeutics and $225 million concurrent private placement</a></li>
+        </ol>
+      </div>
+      <div class="contact reveal" style="--d:.08s">
+        <div class="inv-cta">
+          <a class="btn btn-light" href="https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-ghost-light" href="https://ir.lisata.com/financials-filings/quarterly-results?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=lisata-ir-2026-12&amp;utm_content=investors" target="_blank" rel="noopener">Explore Quarterly Results</a>
+          <a class="btn btn-ghost-light" href="https://ir.lisata.com/investor-resources/email-alerts?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=lisata-ir-2026-12&amp;utm_content=alerts" target="_blank" rel="noopener">Sign up for email alerts</a>
+        </div>
+        <h3>Investor contacts</h3>
+        <p>Lisata: John Menditto, <a href="mailto:jmenditto@lisata.com">jmenditto@lisata.com</a><br>Marea: Lauren Glaser, Meru Advisors, <a href="mailto:lglaser@meruadvisors.com">lglaser@meruadvisors.com</a><sup class="fn"><a href="#fn-1">1</a></sup></p>
+        <h3>Filings</h3>
+        <p><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000320017&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">All SEC filings on EDGAR <span aria-hidden="true">&rarr;</span></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+<div class="foot-top">
+  <img class="foot-logo" src="img/logo-white.svg" width="136" height="22" alt="Marea Therapeutics">
+  <p class="footer-links"><a href="https://ir.lisata.com/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=lisata-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Official investor relations</a><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000320017&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings on EDGAR</a><a href="https://www.sec.gov/Archives/edgar/data/320017/000032001726000044/0000320017-26-000044-index.htm" target="_blank" rel="noopener">Q3 2026 Form 10-Q</a><a href="https://www.mareatx.com/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=lisata-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Marea Therapeutics</a><a href="https://ir.lisata.com/investor-resources/email-alerts?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=lisata-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Email alerts</a></p>
+</div>
+<div class="sources-wrap">
+<p class="sources-h">Sources</p>
+<ol class="sources">
+  <li id="fn-1"><a href="https://www.sec.gov/Archives/edgar/data/320017/000114036126036866/0001140361-26-036866-index.htm" target="_blank" rel="noopener">Form 8-K filed Sep 17, 2026</a> and its <a href="https://www.sec.gov/Archives/edgar/data/320017/000114036126036866/ef20082158_ex99-1.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: Lisata Therapeutics Announces Acquisition of Marea Therapeutics and $225 Million Concurrent Private Placement (Marea's positioning, the oversubscribed financing and its investors, management titles, Dr. Love's appointment and background, investor contacts)</li>
+  <li id="fn-2"><a href="https://www.sec.gov/Archives/edgar/data/320017/000032001726000044/0000320017-26-000044-index.htm" target="_blank" rel="noopener">Quarterly report on Form 10-Q</a> for the quarter ended Sep 30, 2026, filed Nov 13, 2026: ANGPTL4 genetics, MAR005 as the planned Phase 3 candidate, TYDAL Part A results presented at AHA and published in NEJM in November 2026 (placebo-adjusted 39.1% to 45.5%), MAR002 and TROUGH-2 design, $225 million gross proceeds on Sep 18, 2026, cash and cash equivalents</li>
+  <li id="fn-3"><a href="https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm" target="_blank" rel="noopener">Marea Therapeutics corporate presentation, December 2026</a>, filed as Exhibit 99.1 to Form 8-K on Dec 7, 2026: market estimates (EvaluatePharma, ClearView), TYDAL-TIMI 78 design, subgroup and safety results (O'Donoghue et al., NEJM 2026), FDA agreement to PK bridging, MAR002 Phase 1 data and target profile, TROUGH-2 first dosing, milestones and expected timing</li>
+  <li id="fn-4"><a href="https://www.sec.gov/Archives/edgar/data/320017/000114036126039986/0001140361-26-039986-index.htm" target="_blank" rel="noopener">Definitive proxy statement filed Oct 19, 2026</a>: if the required stockholder matters and the Nasdaq listing application are approved, the company expects to change its name to Marea Therapeutics, Inc. and trade as MREA</li>
+  <li id="fn-5"><a href="https://www.sec.gov/Archives/edgar/data/320017/000114036126046422/ef20086967_defa14a.htm" target="_blank" rel="noopener">Proxy supplement No. 3 filed Dec 1, 2026</a>: the annual meeting stands adjourned to Dec 8, 2026, solely for the proposal to convert the Series C preferred stock</li>
+  <li id="fn-6"><a href="https://www.sec.gov/Archives/edgar/data/320017/000114036126039602/ef20083796_ex99-1.htm" target="_blank" rel="noopener">Form 8-K filed Oct 14, 2026, Exhibit 99.1</a>: Lisata Therapeutics Appoints Jeff Farrow to Board of Directors</li>
+  <li id="fn-7">Marea Therapeutics website, <a href="https://www.mareatx.com/about/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=lisata-ir-2026-12&amp;utm_content=sources" target="_blank" rel="noopener">about and team</a>: leadership roles, biographies and photographs; the logomark drawn in the hero is Marea's</li>
+</ol>
+</div>
+<p class="fls">Lisata Therapeutics, Inc. (Nasdaq: LSTA) acquired Marea Therapeutics, Inc. on Sep 17, 2026; this page tells the combined company's story using Marea's name and brand. Lisata files annual reports on Form 10-K, quarterly reports on Form 10-Q and current reports on Form 8-K; its risk factors are in those reports. The conversion of the Series C preferred stock awaits stockholder approval, and the annual meeting has been adjourned to Dec 8, 2026 for that proposal alone.<sup class="fn"><a href="#fn-5" id="fr-5">5</a></sup> MAR001, MAR005 and MAR002 are investigational and not approved in any indication. Clinical results are as reported by the company; MAR002 figures are from healthy volunteers, and the dosing comparison shows a target profile, not trial results. Financial figures are as filed. Numbered notes link each figure to its source document. The tide chart and the dosing calendar were drawn for this page from the company's disclosures.</p>
+    <p class="fls"><b>About this page:</b> This is an independent design concept and is not the official Lisata Therapeutics investor relations website. It is not affiliated with, endorsed by, or maintained by Lisata Therapeutics, Inc. Figures were assembled from public materials at a point in time and may be outdated; verify every figure against the company's official SEC filings. For official information, visit <a href="https://ir.lisata.com/">ir.lisata.com</a>.</p>
+    <p class="fls"><b>Forward-Looking Statements:</b> This website contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding whether stockholders approve the conversion of the Series C preferred stock and Nasdaq approves the company's initial listing application, and the cash-settlement rights Series C holders would have if conversion shares cannot be delivered, which the company's Form 10-Q for the quarter ended September 30, 2026 identifies as raising substantial doubt about its ability to continue as a going concern; the timing, conduct and results of the TYDAL-TIMI 78 Part B, TROUGH-2 and planned Phase 3 trials; whether the FDA agrees with the company's interpretation of its data and its planned pharmacokinetic bridging from MAR001 to MAR005; competition, including from APOC3-targeting therapies and existing acromegaly treatments; the integration of Marea's business; the need for additional financing; dilution; and the company's ability to obtain, maintain and enforce its patents. These statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to differ materially from those expressed or implied. We undertake no obligation to update any forward-looking statements except as required by law. See the company's SEC filings, including its most recent 10-K and 10-Q, for a full discussion of risk factors.</p>
+    <p class="market-note">Market data, where shown, is delayed at least 15 minutes and provided for this concept only. Real-time quotes and official figures are available through the company's investor relations site and SEC filings. This page shows no share quote. Figures are from Lisata Therapeutics' quarterly report on Form 10-Q for the quarter ended September 30, 2026, its Form 8-K reports and proxy materials, and the Marea Therapeutics corporate presentation filed on December 7, 2026, the latest available when this page was built. Share counts are not shown because of the one-for-fifteen reverse stock split effective November 23, 2026.</p>
+  </div>
+</footer>
+
+<script>
+/* mediaconsole motion: inlined by scaffold.mjs at the end of body, identical on every page; never edit it.
+   Sets html.js, runs the ONE reveal observer (fires the mc:reveal hook), scroll-spy, hamburger aria, and the
+   #hero-motif .paused toggle (off-screen, hidden tab, [data-motif-toggle]). Null-guarded: a failure reveals everything. */
+(function(){
+  var d=document,root=d.documentElement;
+  root.classList.add('js');
+  var reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var hasIO='IntersectionObserver' in window;
+  function fire(el,name,detail){
+    var ev;
+    try{ev=new CustomEvent(name,{bubbles:true,detail:detail})}
+    catch(x){ev=d.createEvent('CustomEvent');ev.initCustomEvent(name,true,false,detail)}
+    el.dispatchEvent(ev);
+  }
+  /* mc:reveal fires ONCE per .reveal element, bubbling, as .in lands; detail.reduced is true under reduced motion.
+     Components hook here (counters.js) instead of adding a second observer. */
+  function show(el){
+    if(el.classList.contains('in'))return;
+    el.classList.add('in');
+    fire(el,'mc:reveal',{reduced:reduce});
+  }
+  try{
+    var els=[].slice.call(d.querySelectorAll('.reveal'));
+    if(reduce||!hasIO){els.forEach(show)}
+    else{
+      var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);show(e.target)}})},{threshold:.12});
+      els.forEach(function(el){io.observe(el)});
+    }
+  }catch(err){root.classList.remove('js');[].forEach.call(d.querySelectorAll('.reveal'),function(el){el.classList.add('in')})}
+  try{
+    var burger=d.querySelector('.nav-burger'),links=d.getElementById('nav-links'),nav=d.querySelector('.site-nav');
+    if(burger&&links){
+      var setOpen=function(o){links.classList.toggle('open',o);burger.setAttribute('aria-expanded',o?'true':'false')};
+      burger.addEventListener('click',function(){setOpen(!links.classList.contains('open'))});
+      links.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setOpen(false)});
+      d.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&links.classList.contains('open')){setOpen(false);burger.focus()}});
+    }
+    if(nav){var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>8)};window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
+  }catch(err){}
+  try{
+    var na=[].slice.call(d.querySelectorAll('.nav-links a[href^="#"]:not(.btn)'));
+    if(na.length&&hasIO){
+      var so=new IntersectionObserver(function(en){en.forEach(function(e){
+        if(!e.isIntersecting)return;var id='#'+e.target.id;
+        na.forEach(function(a){var on=a.getAttribute('href')===id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+      })},{rootMargin:'-40% 0px -55% 0px'});
+      na.forEach(function(a){var t=d.getElementById(a.getAttribute('href').slice(1));if(t)so.observe(t)});
+    }
+  }catch(err){}
+  /* hero motif pause: toggles .paused on #hero-motif (off-screen, hidden tab, or the user's [data-motif-toggle]).
+     The class is the whole contract: substrate CSS pauses every CSS animation inside it; JS motifs watch it (wave.js). */
+  try{
+    var motif=d.getElementById('hero-motif');
+    if(motif&&!reduce){
+      var hero=d.getElementById('hero')||motif,hv=true,user=false,tg=[].slice.call(d.querySelectorAll('[data-motif-toggle]'));
+      var sm=function(){var p=user||!hv||d.hidden;motif.classList.toggle('paused',p)};
+      if(hasIO)new IntersectionObserver(function(en){en.forEach(function(e){hv=e.isIntersecting});sm()},{threshold:0}).observe(hero);
+      d.addEventListener('visibilitychange',sm);
+      tg.forEach(function(b){
+        b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){user=!user;tg.forEach(function(t){t.setAttribute('aria-pressed',user?'true':'false')});sm()});
+      });
+    }
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
